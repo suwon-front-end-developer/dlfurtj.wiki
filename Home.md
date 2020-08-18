@@ -1,1 +1,1 @@
-Welcome to the dlfurtj wiki!
+Welcome to the **Difurtj** WIKI! ✨
